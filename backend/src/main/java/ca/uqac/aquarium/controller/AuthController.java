@@ -1,5 +1,6 @@
 package ca.uqac.aquarium.controller;
 
+import ca.uqac.aquarium.annotation.WithRateLimitProtection;
 import ca.uqac.aquarium.dto.auth.login.LoginRequest;
 import ca.uqac.aquarium.dto.auth.login.LoginResponse;
 import ca.uqac.aquarium.dto.auth.register.RegisterRequest;
@@ -45,6 +46,7 @@ public class AuthController {
     }
 
     @PostMapping("/login")
+    @WithRateLimitProtection
     public LoginResponse login(@Valid @RequestBody LoginRequest request) {
         Authentication auth = authenticationManager.authenticate(
                 new UsernamePasswordAuthenticationToken(request.username(), request.password()));
@@ -56,6 +58,7 @@ public class AuthController {
     }
 
     @PostMapping("/register")
+    @WithRateLimitProtection
     public LoginResponse register(@Valid @RequestBody RegisterRequest request) {
         if (userRepository.existsByUsername(request.username())) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Username already taken");
