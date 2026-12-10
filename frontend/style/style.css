@@ -163,25 +163,36 @@ h2 {
   border-right: 1px solid rgba(255, 255, 255, 0.2);
 }
 
+#retour-container {
+  margin-top: auto;
+  margin-bottom: 15%
+}
+
+#retour-container a{
+  text-decoration: none;
+  color: #ffffff;
+}
+
 
 
 .btn-texture {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    margin-top: 1px;
     padding: 12px 16px;
-    color: #ffffff;
-    border: none;
+    color: #1e5ec7;
+    border: solid 2px transparent;
+    background-image: linear-gradient(white, white), linear-gradient(153deg, rgb(103, 221, 67) 0%, rgba(163, 226, 236, 1) 100%);
     border-radius: 2rem;
-    background: #4bb6c9;
-    background: radial-gradient(circle,rgba(75, 182, 201, 1) 21%, rgba(41, 151, 171, 1) 69%);
     font-family: 'Space Grotesk', sans-serif;
     font-size: 1rem;
     font-weight: 600;
     cursor: pointer;
     transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.btn-texture:hover {
+    transform: scale(1.05);
 }
 
 
