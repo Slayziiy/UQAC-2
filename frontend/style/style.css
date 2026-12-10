@@ -64,6 +64,15 @@ body {
   position: relative;
 }
 
+h2 {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #ffffff;
+  margin: 0;
+  text-align: center;
+}
+
 #etoile_suite{
     position: absolute;
     top: 0;
@@ -157,14 +166,15 @@ body {
 
 
 .btn-texture {
-  padding: 12px 16px;
-  border: none;
-  border-radius: 2rem;
-  background: rgba(3, 82, 200, 0.618);
-  color: #ffffff;
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 1rem;
-  font-weight: 600;
+    margin-top: 1px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 2rem;
+    background: rgb(3, 82, 200);
+    color: #ffffff;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
 }
 
 
