@@ -11,6 +11,16 @@ form.addEventListener('submit', async (event) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(user)
     });
+
+    //pas bien :(
+    if (!response.ok) {
+      if (response.status === 409) {
+        alert('Nom d\'utilisateur déja pris');
+      } else {
+          alert('Erreur ' + response.status);
+      }
+      return;
+    }
     
     const { token } = await response.json();
     sessionStorage.setItem('token', token);
