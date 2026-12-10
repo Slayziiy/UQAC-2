@@ -31,7 +31,7 @@ const maxPoissons = 20;
 let poissonsActuels = [];
 let modelePoissonOriginal = null;
 
-loader.load('src/aquarium.glb', function (gltf) {
+loader.load(new URL('./3D/aquarium.glb', import.meta.url).href, function (gltf) {
   const aquarium = gltf.scene;
   aquarium.rotation.y = Math.PI / 2;
 
@@ -53,7 +53,7 @@ loader.load('src/aquarium.glb', function (gltf) {
   console.error("Erreur chargement aquarium :", error);
 });
 
-loader.load('src/poisson.glb', function (gltf) {
+loader.load(new URL('./3D/poisson.glb', import.meta.url).href, function (gltf) {
   modelePoissonOriginal = gltf.scene;
 }, undefined, function (error) {
   console.error("Erreur chargement poisson :", error);
