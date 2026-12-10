@@ -184,9 +184,7 @@ h2 {
     transition: transform 0.25s ease, background 0.25s ease;
 }
 
-.btn-texture:hover {
-  background: rgb(14, 98, 224);
-}
+
 
 .bulle-icone {
   width: 24px;

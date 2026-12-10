@@ -12,6 +12,16 @@ form.addEventListener('submit', async (event) => {
       body: JSON.stringify(user)
     });
 
+    //pas bien :(
+    if (!response.ok) {
+      if (response.status === 401) {
+        alert('Nom d\'utilisateur ou mot de passe incorrect.');
+      }else {
+        alert('Erreur ' + response.status);
+      }
+      return;
+    }
+
     const { token } = await response.json();
     sessionStorage.setItem('token', token);
     window.location.href = './aquarium.html';
