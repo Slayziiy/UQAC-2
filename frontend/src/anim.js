@@ -30,7 +30,7 @@ const bubbles = [
 
 bubbles.forEach((bubbleSettings) => {
   const bubble = document.createElement("img");
-  bubble.src = "src/img/bibule.svg";
+  bubble.src = new URL('./img/bibule.svg', import.meta.url).href;
   bubble.alt = "";
   bubble.className = "bulle";
   bubble.setAttribute("aria-hidden", "true");

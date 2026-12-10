@@ -22,7 +22,7 @@ scene.add(light);
 const loader = new GLTFLoader();
 let poisson = new THREE.Object3D();
 
-loader.load('src/3D/poisson.glb', function (gltf) {
+loader.load(new URL('./3D/poisson.glb', import.meta.url).href, function (gltf) {
   poisson = gltf.scene;
   scene.add(poisson);
 }, undefined, function (error) {

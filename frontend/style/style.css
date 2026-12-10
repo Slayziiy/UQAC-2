@@ -3,6 +3,12 @@ body {
   overflow: hidden;
 }
 
+.scene-section {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+}
+
 /*Style de l'index*/
 #poisson {
   position: relative; 
