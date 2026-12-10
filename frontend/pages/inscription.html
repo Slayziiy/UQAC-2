@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="auth-page">
+    <main>
+      <a class="back" href="../index.html">Retour à l'accueil</a>
+
+      <form id="form">
+        <div>
+          <label for="username">Nom d'utilisateur</label>
+          <input id="username" name="username" type="text" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Mot de passe</label>
+          <input id="password" name="password" type="password" required>
+        </div>
+
+        <button class="submit" type="submit">Créer mon compte</button>
+      </form>
+
+      <p>Déjà inscrit ? <a href="./connexion.html">Connecte-toi</a></p>
+    </main>
+
+    <script type="module" src="../src/inscription.js"></script>
+  </body>
+</html>
