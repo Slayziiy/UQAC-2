@@ -1,9 +1,6 @@
 import gsap from 'gsap';
 
 const bubblesContainer = document.querySelector(".bulles-container");
-if (!bubblesContainer) {
-  throw new Error('Missing ".bulles-container" element');
-}
 
 const bubbles = [
   { left: 4, size: 2.2, opacity: 0.38, blur: 0.8, start: 0, duration: 1.3, travel: 125 },

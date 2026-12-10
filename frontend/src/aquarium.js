@@ -49,26 +49,18 @@ loader.load(new URL('./3D/aquarium.glb', import.meta.url).href, function (gltf) 
   });
 
   scene.add(aquarium);
-}, undefined, function (error) {
-  console.error("Erreur chargement aquarium :", error);
 });
 
 loader.load(new URL('./3D/poisson.glb', import.meta.url).href, function (gltf) {
   modelePoissonOriginal = gltf.scene;
-}, undefined, function (error) {
-  console.error("Erreur chargement poisson :", error);
 });
 
 window.ajouterPoisson = function(urlTexture) {
   if (poissonsActuels.length >= maxPoissons) {
-    alert("L'aquarium est complet (maximum 10 poissons) !");
+    alert("Trop de poissons !");
     return;
   }
 
-  if (!modelePoissonOriginal) {
-    console.warn("Le modèle du poisson n'est pas encore prêt.");
-    return;
-  }
 
   const nouveauPoisson = modelePoissonOriginal.clone();
   nouveauPoisson.scale.set(0.15, 0.15, 0.15);
