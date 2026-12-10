@@ -64,6 +64,15 @@ body {
   position: relative;
 }
 
+.suite h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  font-size: 3rem;
+  color: #1e5ec7;
+  margin: 0;
+  text-align: center;
+}
+  
 h2 {
   font-family: 'Fredoka', sans-serif;
   font-weight: 700;
@@ -103,9 +112,6 @@ h2 {
   font-size: 1.1rem;
   font-weight: 700;
   color: #ffffff;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-  cursor: pointer;
-
   border-radius: 5rem;
   background-color:#9ad2ff;
 }

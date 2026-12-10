@@ -27,7 +27,7 @@ scene.add(directionalLight);
 const loader = new GLTFLoader();
 const textureLoader = new THREE.TextureLoader();
 
-const maxPoissons = 20;
+const maxPoissons = 100;
 let poissonsActuels = [];
 let modelePoissonOriginal = null;
 
@@ -63,7 +63,7 @@ window.ajouterPoisson = function(urlTexture) {
 
 
   const nouveauPoisson = modelePoissonOriginal.clone();
-  nouveauPoisson.scale.set(0.15, 0.15, 0.15);
+  nouveauPoisson.scale.set(0.05, 0.05, 0.05);
 
   if (urlTexture) {
     textureLoader.load(urlTexture, (texture) => {
