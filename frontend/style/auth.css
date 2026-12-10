@@ -93,3 +93,19 @@ a:hover {
   background-color: #9ad2ff;
   color: white;
 }
+
+
+/*poisson sur des pages inscription et connexion*/
+
+#mini-poisson {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 12px auto;
+  pointer-events: none;
+}
+
+#mini-poisson canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
