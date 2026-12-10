@@ -7,18 +7,13 @@ if (container) {
   const scene = new THREE.Scene();
 
   const getSize = () => ({
-    width: container.clientWidth || 120,
-    height: container.clientHeight || 120
+    width: container.clientWidth || 200,
+    height: container.clientHeight || 200
   });
 
-  const initialSize = getSize();
-  const camera = new THREE.PerspectiveCamera(
-    75,
-    initialSize.width / initialSize.height,
-    0.1,
-    1000
-  );
-  camera.position.z = 5;
+    const initialSize = getSize();
+    const camera = new THREE.PerspectiveCamera(75, container.clientWidth / container.clientHeight, 0.1, 1000);
+    camera.position.z = 5;
 
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
   renderer.setClearColor(0xffffff, 0);
@@ -38,7 +33,7 @@ if (container) {
     new URL('./3D/poisson.glb', import.meta.url).href,
     function (gltf) {
       poisson = gltf.scene;
-      poisson.scale.set(0.35, 0.35, 0.35);
+      poisson.scale.set(1.25, 1.25, 1.25);
 
       poisson.traverse((child) => {
         if (child.isMesh && child.material) {

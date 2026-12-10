@@ -82,9 +82,22 @@ h2 {
     z-index: -1;
 }
 
+#btn-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+  z-index: 5; 
+  background-color:#ffffffd0;
+  padding : 50px;
+  border-radius: 2rem;
+  border: solid 2px #9ad2ff;
+  position: relative;
+}
+
 .btn-bulle {
   position: relative;
   text-decoration: none;
+  text-align: center;
   padding: 15px 35px;
   font-family: 'Space Grotesk', sans-serif; 
   font-size: 1.1rem;
@@ -94,36 +107,9 @@ h2 {
   cursor: pointer;
 
   border-radius: 5rem;
-  
-
-  background: radial-gradient(
-    circle at 30% 25%, 
-    rgba(255, 255, 255, 0.45) 0%, 
-    rgba(255, 255, 255, 0.1) 40%, 
-    rgba(255, 255, 255, 0.05) 100%
-  );
-  
-
- 
-  box-shadow: 
-    inset 0 4px 10px rgba(255, 255, 255, 0.6),   
-    inset 0 -4px 10px rgba(0, 180, 255, 0.3);
-
-  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  background-color:#9ad2ff;
 }
 
-.btn-bulle::before {
-  content: '';
-  position: absolute;
-  top: 6px;
-  left: 18px;
-  width: 25px;
-  height: 8px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.6);
-  transform: rotate(-15deg);
-  pointer-events: none;
-}
 
 
 .btn-bulle:hover {
