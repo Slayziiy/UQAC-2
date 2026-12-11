@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <title>Aquarium</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="layout-aquarium">
+      <aside class="sidebar-textures">
+        <h2>Couleur des poissons</h2>
+        <button class="btn-texture" type="button" onclick="ajouterPoisson('../src/img/texture_bleue.jpg')">
+            <img class="bulle-icone" src="../src/img/bibule.svg" alt="">
+            <span>Poisson Bleu</span>
+        </button>
+        <button class="btn-texture" type="button" onclick="ajouterPoisson('../src/img/texture_rouge.jpg')">
+            <img class="bulle-icone" src="../src/img/bibule.svg" alt="">
+            <span>Poisson Rouge</span>
+        </button>
+        <button class="btn-texture" type="button" onclick="ajouterPoisson('../src/img/texture_jaune.jpg')">
+            <img class="bulle-icone" src="../src/img/bibule.svg" alt="">
+            <span>Poisson Jaune</span>
+        </button>
+        <button class="btn-texture" type="button" onclick="ajouterPoisson('../src/img/texture_verte.jpg')">
+            <img class="bulle-icone" src="../src/img/bibule.svg" alt="">
+            <span>Poisson Vert</span>
+        </button>
+        <button class="btn-texture" type="button" onclick="ajouterPoisson('../src/img/texture_rose.jpg')">
+            <img class="bulle-icone" src="../src/img/bibule.svg" alt="">
+            <span>Poisson Rose</span>   
+        </button>
+
+        <div id="retour-container">
+          <a href="../index.html" id="retour">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house-arrow-left preview-icon">
+              <path d="M12.343 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v2.354"/>
+              <path d="m18 15-3 3"/><path d="M21 18h-6l3 3"/><path d="M9 21v-8a1 1 0 0 1 1-.999h4a1 1 0 0 1 .857.485"/>
+            </svg>
+          </a>
+        </div>
+      </aside>
+
+      <main id="scene-aquarium"></main>
+    </div>
+
+    <script type="module" src="../src/aquarium.js"></script>
+  </body>
+</html>

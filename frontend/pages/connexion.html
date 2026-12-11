@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="../style/auth.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <main>
+
+      <div id="mini-poisson" aria-hidden="true"></div>
+
+      <h2>Connexion</h2>
+      <form id="form">
+        <img id="star" src="../src/img/star_suite.svg" alt="etoile" >
+        <div>
+          <label for="username">Nom d'utilisateur</label>
+          <input id="username" name="username" type="text"  required>
+        </div>
+
+        <div class="field">
+          <label for="password">Mot de passe</label>
+          <input id="password" name="password" type="password"  required>
+        </div>
+
+        <button class="btn" type="submit">Connexion</button>
+      </form>
+
+      <p>Pas encore de compte ? <a href="./inscription.html">Inscris-toi</a></p>
+      <a class="back" href="../index.html">Retour à l'accueil</a>
+    </main>
+
+    <script type="module" src="../src/connexion.js"></script>
+    <script type="module" src="../src/miniPoisson.js"></script>
+  </body>
+</html>
